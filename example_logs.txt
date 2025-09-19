@@ -1,0 +1,9 @@
+# Simulated scanner output (example)
+{
+  "scanned": 6,
+  "suspicious": [
+    {"type":"startup_entry","name":"update-service.exe","path":"C:\\Users\\Public\\update-service.exe","reason":"unusual_startup_location"},
+    {"type":"process","pid":4520,"name":"keylogger-sim.exe","path":"C:\\Temp\\keylogger-sim.exe","reason":"matches_suspicious_name"}
+  ],
+  "notes":"This is simulated output for testing."
+}
